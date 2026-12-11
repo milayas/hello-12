@@ -1,0 +1,6 @@
+{
+  "name": "Hello",
+  "description": "A welcoming interactive greeting studio celebrating how the world says hello.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
